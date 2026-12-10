@@ -1,0 +1,9 @@
+# Secrets reals: mai al repo
+.env
+*.env
+*.key
+*.pem
+id_ed25519*
+# Temporals
+*.swp
+.DS_Store
