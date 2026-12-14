@@ -1,9 +1,12 @@
-# Secrets reals: mai al repo
+# Credencials reals: mai al repositori
+*.local.php
 .env
-*.env
-*.key
-*.pem
-id_ed25519*
-# Temporals
+
+# Imatges que pugen els usuaris de l'Extagram: són dades, no codi
+app/uploads/*
+!app/uploads/.gitkeep
+
+# Còpies de seguretat i fitxers temporals dels editors
+*.bak
 *.swp
-.DS_Store
+*~
