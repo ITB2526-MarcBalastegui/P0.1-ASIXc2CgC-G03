@@ -70,8 +70,8 @@ Cada persona hi dedica 10 hores per sprint, és a dir, 30 hores per sprint i 90 
 |---|---|---|---|---|
 | R-N01 | 2 | 2 GB | Default, ITB13, ITB14, VPN | Router, NAT i tallafocs |
 | D-N01 | 2 | 2 GB | ITB14 | DNS i DHCP |
-| B-N01 | 4 | 8 GB | ITB14 | MySQL (S7) |
-| W-N01 | 2 | 4 GB | ITB13, VPN | Servidor web: MVP a l'Sprint 1 i contenidors S1–S6 a l'Sprint 2 |
+| B-N01 | 4 | 8 GB | ITB14 | MySQL per a l'MVP de l'Sprint 1 |
+| W-N01 | 2 | 4 GB | ITB13, VPN | Servidor web: MVP a l'Sprint 1 i contenidors S1–S7 a l'Sprint 2 |
 
 Els clients Windows i Linux es creen a partir de les plantilles d'escriptori d'Isard, només amb ITB14.
 
