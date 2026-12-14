@@ -68,7 +68,7 @@ Tot i el repartiment, cada membre ha de conèixer i poder defensar tot el projec
 
 ## 5. Estat del ProofHub
 
-![Backlog de l'Sprint 1 a ProofHub](../img/actes/sprint1-planning-proofhub.png)
+![Backlog de l'Sprint 1 a ProofHub](/docs/img/actes/sprint1-planning-proofhub.png)
 
 *Projecte `P0.1-ASIXc2C-G03` a ProofHub en el moment de la reunió: les 19 tasques de l'Sprint 1 a To Do, amb responsable i dates.*
 
