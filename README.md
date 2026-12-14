@@ -24,7 +24,7 @@ Desplegar Extagram amb alta disponibilitat i escalabilitat, segons l'arquitectur
 | Membre | Rol | Responsabilitats |
 |---|---|---|
 | Victor Barreda | Xarxa | R-N01, D-N01 (DNS i DHCP), clients, xarxes Docker i esquema de xarxa |
-| Adam Ben Mansor | Dades | B-N01 / S7 (MySQL), esquema d'`extagram_db` i emmagatzematge de les imatges |
+| Adam Ben Mansor | Dades | B-N01 (MySQL a l'Sprint 1), contenidor S7, esquema d'`extagram_db` i emmagatzematge de les imatges |
 | Marc Balastegui | Web i Git | Repositori, W-N01, Nginx i PHP-FPM, contenidors S1–S6 |
 
 La planificació dels sprints és a [01 – Equip i planificació](docs/01-equip-i-sprints.md), i les actes de les reunions, a [docs/actes](docs/actes/).
@@ -48,7 +48,7 @@ La planificació dels sprints és a [01 – Equip i planificació](docs/01-equip
 |---|---|---|---|
 | [03 – R-N01](docs/03-r-n01.md) | Router: NAT i tallafocs | Victor | 1 |
 | [04 – D-N01](docs/04-d-n01.md) | DNS (amb la zona `extagram.itb`) i DHCP | Victor | 1 |
-| [05 – B-N01](docs/05-b-n01.md) | Base de dades MySQL (S7) | Adam | 1–2 |
+| [05 – B-N01](docs/05-b-n01.md) | Base de dades MySQL de l'MVP | Adam | 1 |
 | [06 – W-N01](docs/06-w-n01.md) | Servidor web i MVP de l'Extagram | Marc | 1 |
 | [07 – Clients](docs/07-clients.md) | PC-Windows i PC-Linux | Victor | 1 |
 
