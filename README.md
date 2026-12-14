@@ -33,18 +33,32 @@ La planificació dels sprints és a [01 – Equip i planificació](docs/01-equip
 
 ## Índex de documentació
 
+### Projecte
+
 | Document | Contingut | Sprint |
 |---|---|---|
 | [00 – Anàlisi](docs/00-analisi.md) | Anàlisi del projecte, necessitats i tecnologies escollides | 1 |
 | [01 – Equip i planificació](docs/01-equip-i-sprints.md) | Rols, sprints, hores, recursos, riscos i prevenció de riscos laborals | 1–3 |
 | [02 – Arquitectura](docs/02-arquitectura.md) | Xarxa, pla d'adreçament, esquema de xarxa i arquitectura S1–S7 | 1–2 |
-| [03 – Infraestructura](docs/03-infraestructura.md) | Router R-N01, DNS i DHCP a D-N01, i clients | 1 |
-| [04 – Base de dades](docs/04-bbdd.md) | MySQL i `extagram_db` | 1–2 |
-| [05 – MVP](docs/05-mvp.md) | Extagram en una sola màquina | 1 |
-| [06 – Docker](docs/06-docker.md) | Contenidors, proxy invers i balanceig | 2–3 |
-| [07 – Proves](docs/07-proves.md) | Funcionament de la web i caiguda de nodes redundants | 2–3 |
-| [08 – Flux Git](docs/08-git.md) | Control de versions i pujada a producció | 1–3 |
 | [Actes](docs/actes/) | Actes dels sprint planning i sprint review | 1–3 |
+
+### Màquines
+
+| Document | Màquina | Responsable | Sprint |
+|---|---|---|---|
+| [03 – R-N01](docs/03-r-n01.md) | Router: NAT i tallafocs | Victor | 1 |
+| [04 – D-N01](docs/04-d-n01.md) | DNS (amb la zona `extagram.itb`) i DHCP | Victor | 1 |
+| [05 – B-N01](docs/05-b-n01.md) | Base de dades MySQL (S7) | Adam | 1–2 |
+| [06 – W-N01](docs/06-w-n01.md) | Servidor web i MVP de l'Extagram | Marc | 1 |
+| [07 – Clients](docs/07-clients.md) | PC-Windows i PC-Linux | Victor | 1 |
+
+### Aplicació i tancament
+
+| Document | Contingut | Sprint |
+|---|---|---|
+| [08 – Docker](docs/08-docker.md) | Contenidors S1–S7, proxy invers, balanceig i volums | 2–3 |
+| [09 – Proves](docs/09-proves.md) | Funcionament de la web i caiguda de nodes redundants | 2–3 |
+| [10 – Flux Git](docs/10-git.md) | Control de versions i pujada a producció | 1–3 |
 
 Els documents s'afegeixen a mesura que avança el projecte.
 
@@ -53,16 +67,23 @@ Els documents s'afegeixen a mesura que avança el projecte.
 ## Estructura del repositori
 
 ```
-P0.1-ASIXc2gC-G03/
-├── README.md        Aquesta pàgina
-├── app/             Codi de l'Extagram
-├── docker/          docker-compose.yml i configuració dels contenidors
-├── config/          Fitxers de configuració reals de cada màquina
-├── sql/             Script de creació de la base de dades
-├── docs/            Documentació, un fitxer per apartat
-│   ├── actes/       Actes de les reunions d'sprint
-│   └── img/         Captures i diagrames, una carpeta per document
-└── manuals/         Manual d'usuari i manual d'administració
+P0.1-ASIXc2CgC-G03/
+├── README.md            Aquesta pàgina
+├── .gitignore
+├── app/                 Codi de l'Extagram (extagram.php, upload.php, style.css, preview.svg)
+├── docker/              docker-compose.yml i configuració dels contenidors (Sprints 2 i 3)
+├── config/              Fitxers de configuració reals, una carpeta per màquina
+│   ├── README.md        Què és cada fitxer i on va
+│   ├── R-N01/
+│   ├── D-N01/
+│   ├── B-N01/
+│   └── W-N01/
+├── sql/                 Script de creació d'extagram_db
+├── docs/
+│   ├── 00-analisi.md … 10-git.md
+│   ├── actes/           Una acta per reunió: sprint1-planning.md, sprint1-review.md…
+│   └── img/             Una carpeta per document: r-n01/, d-n01/, b-n01/, w-n01/…
+└── manuals/             Manual d'usuari i manual d'administració (Sprint 3)
 ```
 
 ## Accés

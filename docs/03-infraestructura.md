@@ -1,3 +1,0 @@
-# Infraestructura
-
-_Pendent._

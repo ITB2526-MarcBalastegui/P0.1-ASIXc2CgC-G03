@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Data** | 10/12/2026 |
+| **Data** | 14/12/2026 |
 | **Assistents** | Victor Barreda, Adam Ben Mansor, Marc Balastegui |
 | **Sprint** | 1, del 15/12/2026 al 19/01/2027 |
 | **Objectiu de l'sprint** | Analitzar el projecte, tornar a muntar la infraestructura i tenir Extagram funcionant en una sola màquina (MVP) |
@@ -45,36 +45,36 @@ Tot i el repartiment, cada membre ha de conèixer i poder defensar tot el projec
 
 | Persona | Tasca | Hores |
 |---|---|---|
-| **Victor** | Sprint planning: backlog al ProofHub i acta | 1 h 30 min |
-| | Anàlisi: xarxa, DNS i proxy invers | 1 h |
-| | Tornar a muntar R-N01 amb la configuració del P0.0 | 1 h 30 min |
-| | Tornar a muntar D-N01 i afegir la zona `extagram.itb` | 2 h 30 min |
-| | Clients Windows i Linux | 1 h |
-| | Documentar la infraestructura | 2 h |
+| **Victor** | Sprint planning, ProofHub i acta | 1 h 30 min |
+| | Anàlisi de la xarxa, el DNS i el proxy invers | 1 h |
+| | Muntar i documentar R-N01 | 1 h 30 min |
+| | Muntar D-N01 amb la zona `extagram.itb` | 2 h 30 min |
+| | Configurar els clients (PC-Windows i PC-Linux) | 1 h |
+| | Documentació de la infraestructura | 2 h |
 | | Sprint review i acta | 30 min |
-| **Adam** | Anàlisi: MySQL i estratègia d'emmagatzematge (carpeta o BLOB) | 1 h 30 min |
-| | Tornar a muntar B-N01 | 1 h 30 min |
-| | MySQL: `extagram_db` i l'usuari `extagram_admin`, només accessible des de la DMZ | 1 h 30 min |
-| | Dissenyar l'ampliació de la taula `posts` (BLOB, nom i tipus MIME) per a l'Sprint 2 | 2 h |
-| | Proves de connexió des de W-N01 | 1 h |
-| | Documentar la base de dades | 2 h 30 min |
-| **Marc** | Crear el repositori, l'estructura de documentació i la deploy key de W-N01 | 1 h 30 min |
-| | Anàlisi: Nginx, PHP-FPM i Docker | 1 h |
-| | Tornar a muntar W-N01 | 1 h |
-| | MVP: Nginx i PHP-FPM a W-N01 | 3 h |
-| | Desplegar l'Extagram amb la pujada d'imatges a la carpeta `uploads` | 2 h |
-| | Documentar l'MVP i el flux Git | 1 h 30 min |
+| **Adam** | Anàlisi de MySQL i de l'emmagatzematge d'imatges en BLOB | 1 h 30 min |
+| | Muntar i documentar B-N01 | 1 h 30 min |
+| | Crear `extagram_db` i l'usuari `extagram_admin` (només des de la DMZ) | 1 h 30 min |
+| | Disseny de l'ampliació de la taula `posts` (BLOB, nom i tipus MIME) | 2 h |
+| | Proves de connexió a la BBDD des de W-N01 | 1 h |
+| | Documentació de la base de dades | 2 h 30 min |
+| **Marc** | Crear el repositori, l'estructura i la deploy key | 1 h 30 min |
+| | Anàlisi de Nginx, PHP-FPM i Docker | 1 h |
+| | Muntar i documentar W-N01 | 1 h |
+| | MVP de l'Extagram amb Nginx i PHP-FPM | 3 h |
+| | Desplegar l'Extagram amb la carpeta `uploads` | 2 h |
+| | Documentació de l'MVP i del flux Git | 1 h 30 min |
 | | **Total** | **30 h (10 h per persona)** |
 
 ## 5. Estat del ProofHub
 
 ![Backlog de l'Sprint 1 a ProofHub](../img/actes/sprint1-planning-proofhub.png)
 
-*Projecte `P0.1-ASIXc2gC-G03` a ProofHub en el moment de la reunió, amb les tasques de l'Sprint 1.*
+*Projecte `P0.1-ASIXc2C-G03` a ProofHub en el moment de la reunió: les 19 tasques de l'Sprint 1 a To Do, amb responsable i dates.*
 
 ## 6. Propers passos
 
 - Marc crea el repositori i hi afegeix la resta de l'equip.
-- Victor torna a muntar R-N01 i D-N01, que les altres màquines necessiten per tenir xarxa i noms.
+- Victor acaba R-N01 (començat el mateix 14/12) i munta D-N01, que les altres màquines necessiten per tenir xarxa i noms.
 - Es confirmen les dates dels sprints amb el professor.
 - Pròxima reunió: sprint review de l'Sprint 1, el 19/01/2027.
